@@ -1,67 +1,33 @@
 CrazyS GitHub page: https://github.com/gsilano/CrazyS
 
-**1. Configure your Ubuntu repositories**
+**1. Install python catkin tools**
 
-Configure your Ubuntu repositories to allow "restricted," "universe," and "multiverse." Here is a guide for doing this: https://help.ubuntu.com/community/Repositories/Ubuntu
+`sudo apt install python3-catkin-tools`
 
-**2. Setup your sources.list**
+**2. Install CrazyS packages**
 
-`sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'`
+`mkdir -p ~/catkin_ws/src`
 
-**3. Set up your keys**
+`cd ~/catkin_ws/src`
 
-`sudo apt install curl`   #if you haven't already installed curl
+`catkin_init_workspace `        # initialize your catkin workspace
 
-`curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -`
+c`d ~/catkin_ws/`
 
-**4. Formal Installation**
+`catkin init`
 
-Make sure your Debian package index is up-to-date
+`cd ~/catkin_ws/src`
 
-`sudo apt update`
+`git clone -b dev/ros-melodic https://github.com/caslabuiowa/CrazyS.git`
 
-Desktop-Full Install
+`git clone -b med18_gazebo9 https://github.com/gsilano/mav_comm.git`
 
-`sudo apt install ros-noetic-desktop-full`
-
-**5. Environment setup**
-
-You must source this script in every bash terminal you use ROS in
-
-`source /opt/ros/noetic/setup.bash`
-
-It can be convenient to automatically source this script every time a new shell is launched. These commands will do that for you.
-
-Bash:
-
-`echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc`
-
-`source ~/.bashrc`
-
-Zsh:
-
-`echo "source /opt/ros/noetic/setup.zsh" >> ~/.zshrc`
-
-`source ~/.zshrc`
-
-**6. Dependencies for building packages**
-
-`sudo apt install python3-rosdep python3-rosinstall python3-rosinstall-generator python3-wstool build-essential`
-
-`sudo apt-get install ros-noetic-octomap ros-noetic-octomap-mapping ros-noetic-octomap-rviz-plugins ros-noetic-octomap-server ros-noetic-octomap-msgs ros-noetic-joy ros-noetic-geodesy ros-noetic-octomap-ros ros-noetic-mavlink ros-noetic-control-toolbox`
-
-`sudo apt-get install libgflags-dev`
-
-`sudo apt install libgoogle-glog-dev`
-
-`sudo apt-get install protobuf-compiler libprotobuf-dev`
-
-Using python3 as default instead of python
-
-`sudo ln -s /usr/bin/python3 /usr/bin/python`
-
-With the following, you can initialize rosdep.
-
-`sudo rosdep init`
+`cd ~/catkin_ws`
 
 `rosdep update`
+
+`catkin build`
+
+`echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc`
+
+`source ~/.bashrc`
