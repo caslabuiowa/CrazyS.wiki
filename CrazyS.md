@@ -12,7 +12,7 @@ CrazyS GitHub page: https://github.com/gsilano/CrazyS
 
 `catkin_init_workspace `        # initialize your catkin workspace
 
-c`d ~/catkin_ws/`
+`cd ~/catkin_ws/``
 
 `catkin init`
 
