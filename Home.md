@@ -15,5 +15,5 @@ Step 2:
 After finishing installation, you can try some given tests:
 [Testing](Testing)
 
-If you meet some problems while installing, it may be helpful:
+If you have some problems while installing, it may be helpful:
 [Q&A](Q&A)
