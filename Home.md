@@ -15,5 +15,5 @@ Step 2:
 Step 3:
 [Testing](Testing)
 
-Step 4:
+If you meet some problems while installing, it may be helpful:
 [Q&A](Q&A)
