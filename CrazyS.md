@@ -60,6 +60,8 @@ Using python3 as default instead of python
 
 `sudo ln -s /usr/bin/python3 /usr/bin/python`
 
+With the following, you can initialize rosdep.
+
 `sudo rosdep init`
 
 `rosdep update`
