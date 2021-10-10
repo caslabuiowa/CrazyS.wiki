@@ -4,6 +4,8 @@ This wiki is designed specifically to streamline the process of running a Crazyf
 
 The following CrazyS instruction is based on Ubuntu 20.04. Please check your system version before starting following steps.
 
+If you have older Ubuntu, please go to https://github.com/gsilano/CrazyS to find your corresponding system version.
+
 Step 1:
 [ROS installation](ROS)
 
