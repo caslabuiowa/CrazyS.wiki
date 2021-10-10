@@ -18,6 +18,8 @@ c`d ~/catkin_ws/`
 
 `cd ~/catkin_ws/src`
 
+Downloading CrazyS from CAS lab Github page. Because some files got revised.
+
 `git clone -b dev/ros-melodic https://github.com/caslabuiowa/CrazyS.git`
 
 `git clone -b med18_gazebo9 https://github.com/gsilano/mav_comm.git`
