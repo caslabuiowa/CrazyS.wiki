@@ -12,7 +12,7 @@ Step 1:
 Step 2: 
 [CrazyS module installation](CrazyS)
 
-Step 3:
+After finishing installation, you can try some given tests.
 [Testing](Testing)
 
 If you meet some problems while installing, it may be helpful:
