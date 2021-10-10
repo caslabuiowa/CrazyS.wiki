@@ -24,7 +24,7 @@ Desktop-Full Install
 
 `sudo apt install ros-noetic-desktop-full`
 
-5. Environment setup
+5. **Environment setup**
 
 You must source this script in every bash terminal you use ROS in
 
@@ -44,7 +44,7 @@ Zsh:
 
 `source ~/.zshrc`
 
-6. Dependencies for building packages
+6. **Dependencies for building packages**
 
 `sudo apt install python3-rosdep python3-rosinstall python3-rosinstall-generator python3-wstool build-essential`
 
