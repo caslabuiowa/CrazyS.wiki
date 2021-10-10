@@ -1,20 +1,20 @@
 CrazyS GitHub page: https://github.com/gsilano/CrazyS
 
-1. **Configure your Ubuntu repositories**
+**1. Configure your Ubuntu repositories**
 
 Configure your Ubuntu repositories to allow "restricted," "universe," and "multiverse." Here is a guide for doing this: https://help.ubuntu.com/community/Repositories/Ubuntu
 
-2. **Setup your sources.list**
+**2. Setup your sources.list**
 
 `sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'`
 
-3. **Set up your keys**
+**3. Set up your keys**
 
 `sudo apt install curl`   #if you haven't already installed curl
 
 `curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -`
 
-4. **Formal Installation**
+**4. Formal Installation**
 
 Make sure your Debian package index is up-to-date
 
@@ -24,7 +24,7 @@ Desktop-Full Install
 
 `sudo apt install ros-noetic-desktop-full`
 
-5. **Environment setup**
+**5. Environment setup**
 
 You must source this script in every bash terminal you use ROS in
 
@@ -44,7 +44,7 @@ Zsh:
 
 `source ~/.zshrc`
 
-6. **Dependencies for building packages**
+**6. Dependencies for building packages**
 
 `sudo apt install python3-rosdep python3-rosinstall python3-rosinstall-generator python3-wstool build-essential`
 
