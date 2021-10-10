@@ -8,8 +8,6 @@ There are some basic launch files where you can load the different multicopters 
 
 `roslaunch rotors_gazebo crazyflie2_hovering_example.launch`
 
-There are some basic launch files where you can load the different multicopters with additional sensors. They can all be found in `~/catkin_ws/src/CrazyS/rotors_gazebo/launch.`
-
 **Swarm hovering example: (A group of quadcopters will fly into sky slowly and start hovering)**
 
 `roslaunch rotors_gazebo crazyflie2_swarm_hovering_example.launch`
