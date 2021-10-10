@@ -6,3 +6,12 @@ The following CrazyS instruction is based on Ubuntu 20.04. Please check your sys
 
 Step 1:
 [ROS installation](ROS)
+
+Step 2: 
+[CrazyS module installation](CrazyS)
+
+Step 3:
+[Test](Test)
+
+Step 4:
+[Q&A](Q&A)
