@@ -11,7 +11,7 @@ Step 2:
 [CrazyS module installation](CrazyS)
 
 Step 3:
-[Test](Test)
+[Testing](Testing)
 
 Step 4:
 [Q&A](Q&A)
