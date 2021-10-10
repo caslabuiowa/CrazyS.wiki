@@ -7,4 +7,5 @@ Configure your Ubuntu repositories to allow "restricted," "universe," and "multi
 2. Setup your sources.list
 
 `sudo apt install curl`   #if you haven't already installed curl
+
 `curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -`
