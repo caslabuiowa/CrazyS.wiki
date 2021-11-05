@@ -6,5 +6,6 @@
 
    3) [Sample tests](Test)
 
-2. Link 2 
+2. Functions in Gazebo
+
 3. [Q&A](Q&A)
