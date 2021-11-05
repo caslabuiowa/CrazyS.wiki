@@ -1,5 +1,4 @@
-1. [Home](Home)
-
+1. CrazyS installation
     a. Sub link
 
 2. Link 2 
