@@ -7,5 +7,7 @@
    3) [Sample tests](Test)
 
 2. Functions in Gazebo
+   
+   1) [Record a simulation](Recording)
 
 3. [Q&A](Q&A)
