@@ -1,5 +1,9 @@
 Official websites for ROS noetic installation: http://wiki.ros.org/noetic/Installation/Ubuntu
 
+The following CrazyS instruction is based on Ubuntu 20.04. Please check your system version before starting following steps.
+
+If you have older Ubuntu, please go to https://github.com/gsilano/CrazyS to find your corresponding system version.
+
 **1. Configure your Ubuntu repositories**
 
 Configure your Ubuntu repositories to allow "restricted," "universe," and "multiverse." Here is a guide for doing this: https://help.ubuntu.com/community/Repositories/Ubuntu
