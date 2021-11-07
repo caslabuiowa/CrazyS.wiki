@@ -26,6 +26,6 @@ Choose a saving path first. After choosing saving path, click the red dot in the
 
 Click the red dot again to stop and save logging.
 
-To play back your simulation. Go to the folder which contains log file. The default name is "state.log".
+To play back your simulation, go to the folder which contains log file. The default name is "state.log".
 
 Open a terminal. Use command `gazebo -u -p state.log` to start.
