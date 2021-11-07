@@ -2,9 +2,9 @@
 
 This wiki is designed specifically to streamline the process of running a Crazyflie simulation for members of the University of Iowa CAS Lab.
 
-The following CrazyS instruction is based on Ubuntu 20.04. Please check your system version before starting following steps.
+You can learn how to use CrazyS package by following side bar in this wiki.
 
-If you have older Ubuntu, please go to https://github.com/gsilano/CrazyS to find your corresponding system version.
+Recommended Ubuntu system is 20.04.
 
 Step 1:
 [ROS installation](ROS)
