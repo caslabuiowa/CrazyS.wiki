@@ -48,4 +48,4 @@ A: Update the pre-installed Gazebo version.
 
 **Q: There is an error about "Could not find a package configuration file provided by "mav_msgs"**
 
-A: Make sure you cloned mav_comm package by using "git clone -b med18_gazebo9 https://github.com/gsilano/mav_comm.git"
+A: Make sure you cloned mav_comm package by using `git clone -b med18_gazebo9 https://github.com/gsilano/mav_comm.git`
